@@ -1,3 +1,2 @@
 ## coolest guy ever
-
-# (me)
+(me)
